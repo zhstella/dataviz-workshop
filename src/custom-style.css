@@ -1,0 +1,15 @@
+/* Import the default Observable Framework styles */
+@import url("observablehq:default.css");
+
+/* Override background colors with lavender */
+:root {
+  --theme-background: #ede7f6;
+  --theme-background-alt: #d1c4e9;
+  --theme-foreground: #1a1a2e;
+  --theme-foreground-alt: #3e2068;
+  --theme-foreground-focus: #6a1b9a;
+  --theme-foreground-muted: #7b6fa0;
+  --theme-foreground-faint: #b39ddb;
+  --theme-foreground-fainter: #d1c4e9;
+  --theme-foreground-faintest: #ede7f6;
+}
